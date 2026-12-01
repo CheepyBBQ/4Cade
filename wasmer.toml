@@ -1,0 +1,12 @@
+[package]
+name = "cheepybbq/4cade"
+version = "0.1.0"
+description = "4Cade Flask mini-games"
+
+[dependencies]
+"python/python" = "=3.13.20"
+"wasmer/bash" = "=1.0.25"
+
+[command.start]
+runner = "https://webc.org/runner/wasi"
+command = "bash -c 'python -m ensurepip --upgrade >/dev/null 2>&1 || true; python -m pip install --no-cache-dir -r requirements.txt && python app.py'"
